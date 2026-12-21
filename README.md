@@ -1,5 +1,5 @@
 # Image-Segmentation-T-cells
-Definiens XD 2.0 script for the image segmentation of T cells, as used in the publication "CARD8 inflammasome signaling in human T cells" (ADD REF)
+Definiens XD 2.0 script for the image segmentation of T cells, as used in the publication: Linder, A., Bauernfried, S., Cheng, Y. et al. CARD8 inflammasome activation triggers pyroptosis in human T cells. EMBO J 39, EMBJ2020105071 (2020)
 
 In brief, the image analysis procedure was the following: 
 1)	We determine of the contours of the individual cells by using the transmitted light images (Channel1) that was acquired together with the fluorescence signal emitted by the PI-positive T cells (Channel2). The individual cells appear as dark, relatively round objects in Channel1 in an heterogeneous background arising from the transmitted light. To facilitate the reliable of the cells the cells, we first invertted Channel1 and applied a 3D-Gaussian filter with a kernel size of 5 × 5 × 3 pixels, followed by a second 3D-Gaussian filter with the same kernel size. We then subtracted the latter image from the previous one. This procedure resulted in a background-subtracted image.
